@@ -1,0 +1,81 @@
+
+=== MISO fuel mix 2023
+https://docs.misoenergy.org/marketreports/historical_gen_fuel_mix_2023.xlsx
+  status 200 | application/octet-stream | 5759249 bytes
+  zip with 17 files, e.g. ['xl/worksheets/sheet1.xml', '[Content_Types].xml', '_rels/.rels']
+  sheets: ['Gen Fuel Mix']
+        0                               1           2        3          4                          5                               6   7   8                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         9
+0     NaN                             NaN         NaN      NaN        NaN                        NaN                             NaN NaN NaN                                                                                                                                                                                                                                                                                                                                                                                                                                         
+
+=== NYISO rtfuelmix monthly zip
+http://mis.nyiso.com/public/csv/rtfuelmix/20230701rtfuelmix_csv.zip
+  status 200 | application/zip | 311686 bytes
+  zip with 31 files, e.g. ['20230701rtfuelmix.csv', '20230702rtfuelmix.csv', '20230703rtfuelmix.csv']
+  first file head:
+    Time Stamp,Time Zone,Fuel Category,Gen MW
+    07/01/2023 00:05:00,EDT,Dual Fuel,4936.0
+    07/01/2023 00:05:00,EDT,Natural Gas,3990.0
+    07/01/2023 00:05:00,EDT,Nuclear,3261.0
+    07/01/2023 00:05:00,EDT,Other Fossil Fuels,0.0
+    07/01/2023 00:05:00,EDT,Other Renewables,269.0
+    07/01/2023 00:05:00,EDT,Wind,525.0
+    07/01/2023 00:05:00,EDT,Hydro,2510.0
+    07/01/2023 00:10:00,EDT,Dual Fuel,4842.0
+    07/01/2023 00:10:00,EDT,Natural Gas,3864.0
+    07/01/2023 00:10:00,EDT,Nuclear,3263.0
+    07/01/2023 00:10:00,EDT,Other Fossil Fuels,0.0
+    07/01/2023 00:10:00,EDT,Other Renewables,273.0
+    07/01/2023 00:10:00,EDT,Wind,518.0
+    07/
+
+=== NYISO public dataset menu
+http://mis.nyiso.com/public/menu.htm
+  status 200 | text/html | 11866 bytes
+  head:
+    
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+    <HTML>
+    <HEAD>
+    <TITLE>P-0 Index</TITLE>
+    <style type="text/css">
+    a {color:#0036aa;}
+    a:visited {color:#0036aa;}
+    a:hover {color:#000066;}
+    .sectionTitle {font:14px arial; color:#000066;font-weight:bold;padding-top:20px;}
+    .section  {font:11px arial; color:#000000;font-weight:bold;padding-top:10px;}
+    .link {font:11px arial;padding-left:10px;}
+    </style>
+    </HEAD>
+    
+    <BODY topmargin="0" bgcolor="#FFCC33">
+    <TABLE BORDER=0 cellpadding="1" cellspacing="1">
+    <tr>
+    	<td valign="top" class="sectionTitle">Pricing Data</td>
+    </tr>
+    <tr>
+    	<td valign="top" cl
+  dataset links mentioning solar/btm/wind: []
+  all dataset links: []
+
+=== ISO-NE fuel mix page
+https://www.iso-ne.com/isoexpress/web/reports/operations/-/tree/gen-fuel-mix
+  status 200 | text/html;charset=UTF-8 | 93408 bytes
+  head:
+    <!DOCTYPE html>
+    <html xmlns="http://www.w3.org/1999/xhtml" lang="en" class="hasFontSmoothing-true">
+    <head>
+        <meta charset="UTF-8">
+        <title>Operations Reports</title>
+        <script type="text/javascript" src="/ruxitagentjs_ICA7NVfhqrux_10347260902154543.js" data-dtconfig="rid=RID_1100717363|rpid=1381115703|domain=iso-ne.com|reportUrl=/rb_bf44331iwz|app=a1d4021633f8377b|srtbv=4|owasp=1|featureHash=ICA7NVfhqrux|rdnt=1|uxrgce=1|cuc=n4k112aj|mel=100000|dpvc=1|md=mdcc1=aa[id^e'signed-in-as'],mdcc2=bsession.currentUser.customerId|lastModification=1792038123311|tp=500,50,0|srbbv=3|agentUri=/ruxita
+
+=== ISO-NE fuel mix CSV
+https://www.iso-ne.com/transform/csv/genfuelmix?start=20230701
+  status 403 | text/html | 47 bytes
+
+=== ISO-NE hourly solar CSV
+https://www.iso-ne.com/transform/csv/hourlysolar?start=20230701
+  status 404 | application/json | 114 bytes
+
+=== ISO-NE BTM solar CSV
+https://www.iso-ne.com/transform/csv/btmsolar?start=20230701
+  status 404 | application/json | 111 bytes
